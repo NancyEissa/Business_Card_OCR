@@ -15,3 +15,7 @@ tesseract-ocr-msa
 tesseract-ocr-ind
 tesseract-ocr-tur
 tesseract-ocr-ces
+tesseract-ocr-rus
+tesseract-ocr-chi-sim
+tesseract-ocr-chi-tra
+tesseract-ocr-jpn
