@@ -1,0 +1,7 @@
+streamlit
+ultralytics
+opencv-python-headless
+pytesseract
+numpy
+requests
+openai
